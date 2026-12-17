@@ -1,0 +1,71 @@
+/* Основные стили */
+* { box-sizing: border-box; }
+body { margin: 0; background: #f9f9f9; color: #242424; font: 14px Arial, sans-serif; }
+a { color: inherit; text-decoration: none; }
+.container { max-width: 1400px; margin: auto; padding: 0 50px; }
+
+/* Шапка и меню */
+.top { background: white; }
+.top-content { display: flex; justify-content: space-between; align-items: center; gap: 20px; padding-top: 20px; padding-bottom: 20px; }
+.logo { width: 158px; }
+.top input { width: 40%; padding: 14px; border: 1px solid #ccc; }
+.menu { background: #d83c47; color: white; }
+.menu-content { display: flex; align-items: center; gap: 25px; padding-top: 22px; padding-bottom: 22px; }
+.menu-content span { margin-left: auto; }
+
+/* Каталог и баннер */
+.banner { display: grid; grid-template-columns: 303px 1fr; gap: 30px; margin-top: 30px; }
+.categories { background: white; padding: 25px 30px; }
+.categories h2 { font-size: 20px; }
+.categories a { display: block; padding: 11px 0; }
+.banner-photo { width: 100%; height: 504px; object-fit: cover; }
+
+/* Карточки */
+.section { margin: 70px 0; }
+.section h2 { text-align: center; margin-bottom: 35px; }
+.products { display: grid; grid-template-columns: repeat(4, 1fr); gap: 30px; }
+.product { background: white; padding: 20px; }
+.product span { color: #b13241; }
+.product img { width: 100%; height: 150px; object-fit: contain; }
+.product p { margin: 12px 0; }
+.product b { margin-right: 10px; }
+button { padding: 8px 12px; color: #c22b3a; background: white; border: 1px solid #c22b3a; cursor: pointer; }
+
+/* Реклама и информация */
+.offers { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; margin: 90px 0; }
+.offer { display: flex; background: #e8e8e8; padding: 30px; }
+.offer div { width: 65%; }
+.offer img { width: 35%; object-fit: contain; }
+.offer h2 { font-size: 24px; }
+.offer a { display: inline-block; padding: 10px 20px; color: white; background: #d83c47; }
+.about { margin: 75px 0; }
+.about p { line-height: 1.6; }
+
+/* Подвал */
+footer { background: #bd2436; color: white; padding: 35px 0; }
+.footer-content { display: grid; grid-template-columns: repeat(5, 1fr); gap: 25px; }
+.footer-content p { line-height: 1.5; }
+.footer-content h3 { font-size: 15px; }
+.footer-logo { width: 150px; }
+.payments { width: 150px; max-width: 100%; }
+footer input { width: 100%; padding: 7px; margin-bottom: 7px; }
+
+/* Адаптация */
+@media (max-width: 900px) {
+    .container { padding: 0 20px; }
+    .top-content, .menu-content { flex-wrap: wrap; }
+    .banner { grid-template-columns: 220px 1fr; }
+    .products { grid-template-columns: repeat(2, 1fr); }
+    .footer-content { grid-template-columns: repeat(3, 1fr); }
+}
+@media (max-width: 600px) {
+    .banner { grid-template-columns: 1fr; }
+    .banner-photo { height: 230px; }
+    .top input { width: 100%; }
+    .menu-content { gap: 12px; }
+    .products { gap: 12px; }
+    .product { padding: 10px; }
+    .product img { height: 100px; }
+    .offers { grid-template-columns: 1fr; }
+    .footer-content { grid-template-columns: 1fr; }
+}
