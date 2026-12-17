@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Идеи для уютного интерьера: оформление гостиной, спальни, рабочего места, освещение, хранение и декор дома.">
+    <meta name="keywords" content="идеи для интерьера, дизайн интерьера, оформление комнаты, уютная квартира, декор дома">
+    <title>FORMA — идеи для интерьера</title>
+    <link rel="icon" href="favicon.png" type="image/png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+    <header class="header">
+        <div class="container header-content">
+            <a class="logo" href="#top">FORMA</a>
+            <nav aria-label="Навигация по сайту">
+                <a href="#gallery">Идеи</a>
+                <a href="#footer">Контакты</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="gallery" id="gallery" aria-label="Подборка идей для интерьера">
+            <div class="column">
+                <article class="card blue big">
+                    <h1><i class="fa-solid fa-couch"></i> Светлая гостиная</h1>
+                    <p>Светлые стены и свободная планировка делают комнату просторнее. Для гостиной подойдут спокойные оттенки, удобный диван и небольшой столик.</p>
+                    <p>Добавьте мягкий плед и несколько подушек, чтобы комната выглядела уютнее.</p>
+                </article>
+                <article class="card blue big">
+                    <h2><i class="fa-solid fa-laptop"></i> Рабочее место</h2>
+                    <p>Стол лучше поставить рядом с окном: так днём будет больше естественного света. Настольная лампа пригодится вечером.</p>
+                    <p>Полки для книг и удобное кресло помогут организовать место для учёбы и работы.</p>
+                </article>
+            </div>
+
+            <div class="column">
+                <article class="card green small">
+                    <h2>Цвет стен</h2>
+                    <p>Светлые оттенки делают комнату просторнее.</p>
+                </article>
+                <article class="card green small">
+                    <h2>Комнатные растения</h2>
+                    <p>Растения добавляют комнате свежести.</p>
+                </article>
+                <article class="card green small">
+                    <h2>Мягкий свет</h2>
+                    <p>Торшер создаёт мягкий вечерний свет.</p>
+                </article>
+                <article class="card blue big">
+                    <h2><i class="fa-solid fa-bed"></i> Спальня для отдыха</h2>
+                    <p>В спальне лучше использовать нейтральные цвета и не перегружать пространство мебелью. Главное — удобная кровать и место для хранения.</p>
+                    <p>Плотные шторы и тёплый свет помогают расслабиться вечером.</p>
+                </article>
+            </div>
+
+            <div class="column">
+                <article class="card green medium">
+                    <h2>Текстиль</h2>
+                    <p>Шторы и подушки добавляют уюта. Подберите два-три цвета.</p>
+                </article>
+                <article class="card green medium">
+                    <h2>Хранение вещей</h2>
+                    <p>Полки и шкафы помогают поддерживать порядок в доме.</p>
+                </article>
+                <article class="card green medium">
+                    <h2>Декор</h2>
+                    <p>Фотографии и вазы украсят комнату. Не перегружайте полки.</p>
+                </article>
+                <article class="card green medium">
+                    <h2>Зона отдыха</h2>
+                    <p>Кресло, торшер и маленький столик создают уголок для чтения.</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer" id="footer">
+        <div class="container footer-content">
+            <span>FORMA © 2026</span>
+            <div class="footer-links">
+                <span><i class="fa-solid fa-house"></i> Идеи для дома</span>
+                <a href="#top"><i class="fa-solid fa-arrow-up"></i> Наверх</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
