@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Магазин реквизита для игры в мафию: наборы, маски и номерки.">
+    <title>Mafia Rekvizit</title>
+    <link rel="icon" href="img/favicon.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Шапка -->
+    <header class="top">
+        <div class="container top-content">
+            <img class="logo" src="img/logo.png" alt="Mafia Rekvizit">
+            <input type="text" placeholder="Поиск товаров" aria-label="Поиск товаров">
+            <span>8 (064) 765-23-34</span>
+            <span>Вход / Регистрация</span>
+        </div>
+    </header>
+    <nav class="menu">
+        <div class="container menu-content">
+            <a href="#catalog">Все товары</a>
+            <a href="#discounts">Скидки и акции</a>
+            <a href="#about">О мафии</a>
+            <a href="#footer">Доставка и оплата</a>
+            <a href="#about">О нас</a>
+            <a href="#footer">Контакты</a>
+            <span>Корзина: 144 323 руб.</span>
+        </div>
+    </nav>
+
+    <main class="container">
+        <!-- Каталог и баннер -->
+        <div class="banner" id="catalog">
+            <aside class="categories">
+                <h2>Каталог товаров</h2>
+                <a href="#hits">Наборы для мафии</a>
+                <a href="#hits">Маски</a>
+                <a href="#hits">Номерки</a>
+                <a href="#hits">Карты</a>
+                <a href="#hits">Скатерти</a>
+                <a href="#hits">Таблички</a>
+                <a href="#hits">Сувениры</a>
+            </aside>
+            <img class="banner-photo" src="img/banner-city.jpg" alt="Мафия — ночной город">
+        </div>
+
+        <!-- Карточки товаров -->
+        <section class="section" id="hits">
+            <h2>Хиты продаж</h2>
+            <div class="products">
+                <article class="product"><span>В наличии</span><img src="img/product-cards.jpg" alt="Номерки"><p>Номерки для игры мафия «Сицилия»</p><p>Цена <b>590 ₽</b> <button>Купить</button></p></article>
+                <article class="product"><span>Скоро поступит</span><img src="img/product-mask.jpg" alt="Маска"><p>Маска для мафии «Чикаго»</p><p>Цена <b>590 ₽</b> <button>Купить</button></p></article>
+                <article class="product"><span>В наличии</span><img src="img/product-cards.jpg" alt="Номерки"><p>Номерки для игры мафия «Сицилия»</p><p>Цена <b>590 ₽</b> <button>Купить</button></p></article>
+                <article class="product"><span>Скоро поступит</span><img src="img/product-mask.jpg" alt="Маска"><p>Маска для мафии «Чикаго»</p><p>Цена <b>590 ₽</b> <button>Купить</button></p></article>
+            </div>
+        </section>
+
+        <section class="section" id="new">
+            <h2>Новинки</h2>
+            <div class="products">
+                <article class="product"><span>В наличии</span><img src="img/product-cards.jpg" alt="Номерки"><p>Номерки для игры мафия «Сицилия»</p><p>Цена <b>590 ₽</b> <button>Купить</button></p></article>
+                <article class="product"><span>Скоро поступит</span><img src="img/product-mask.jpg" alt="Маска"><p>Маска для мафии «Чикаго»</p><p>Цена <b>590 ₽</b> <button>Купить</button></p></article>
+                <article class="product"><span>В наличии</span><img src="img/product-cards.jpg" alt="Номерки"><p>Номерки для игры мафия «Сицилия»</p><p>Цена <b>590 ₽</b> <button>Купить</button></p></article>
+                <article class="product"><span>Скоро поступит</span><img src="img/product-mask.jpg" alt="Маска"><p>Маска для мафии «Чикаго»</p><p>Цена <b>590 ₽</b> <button>Купить</button></p></article>
+            </div>
+        </section>
+
+        <!-- Два рекламных блока -->
+        <div class="offers">
+            <div class="offer"><div><h2>Маска для мафии «Чикаго» уже в продаже</h2><p>590 ₽</p><a href="#hits">Подробнее</a></div><img src="img/promo-mask.jpg" alt="Маска Чикаго"></div>
+            <div class="offer"><div><h2>Маска для мафии «Чикаго» уже в продаже</h2><p>590 ₽</p><a href="#hits">Подробнее</a></div><img src="img/promo-mask.jpg" alt="Маска Чикаго"></div>
+        </div>
+
+        <section class="section" id="discounts">
+            <h2>Товары со скидками</h2>
+            <div class="products">
+                <article class="product"><span>В наличии</span><img src="img/product-cards.jpg" alt="Номерки"><p>Номерки для игры мафия «Сицилия»</p><p>Цена <b>590 ₽</b> <button>Купить</button></p></article>
+                <article class="product"><span>Скоро поступит</span><img src="img/product-mask.jpg" alt="Маска"><p>Маска для мафии «Чикаго»</p><p>Цена <b>590 ₽</b> <button>Купить</button></p></article>
+                <article class="product"><span>В наличии</span><img src="img/product-cards.jpg" alt="Номерки"><p>Номерки для игры мафия «Сицилия»</p><p>Цена <b>590 ₽</b> <button>Купить</button></p></article>
+                <article class="product"><span>Скоро поступит</span><img src="img/product-mask.jpg" alt="Маска"><p>Маска для мафии «Чикаго»</p><p>Цена <b>590 ₽</b> <button>Купить</button></p></article>
+            </div>
+        </section>
+
+        <!-- Текст -->
+        <section class="about" id="about">
+            <h2>О нас</h2>
+            <p>Рады приветствовать вас в интернет-магазине Mafia-Rekvizit.Ru! У нас вы можете купить разнообразный реквизит для игры в мафию: маски, карты, номерки, скатерти и многое другое. Товары в магазине представлены как в виде отдельных позиций, так и в виде готовых наборов. Необходимый реквизит в нашем каталоге найдут любители классической, спортивной и городской мафии.</p>
+            <p>Недорогие наборы для игры в мафию, состоящие из карт и пластиковых масок, отлично подойдут для дружеской вечеринки в домашней обстановке или тайм-баре. Если вы открываете маф-клуб или просто планируете играть в мафию по классическим правилам, выбирайте профессиональные наборы. Реквизит в таких наборах рассчитан на более интенсивный режим эксплуатации, а маски на резинках обеспечивают соблюдение правильной «ночной» посадки игроков за столом.</p>
+            <p>Реквизит для мафии в интернет-магазине Mafia-Rekvizit.Ru вы можете приобрести в технической упаковке, если хотите сэкономить при покупке. А за небольшую доплату мы отправляем его в красивой подарочной упаковке.</p>
+            <p>Большую часть реквизита, представленного в магазине, мы производим самостоятельно. Поэтому наш товар всегда есть в наличии. Любой реквизит или набор для игры в мафию из нашего каталога может быть адаптирован под ваши требования и изготовлен на заказ. Если вам нужен реквизит с вашим логотипом, из определенных материалов или определенного размера, обращайтесь — сделаем!</p>
+            <p>Также в нашем магазине представлена различная сувенирная продукция мафиозной тематики: ручки, значки, кружки, майки и т. д. Доставку производим по России и странам СНГ!</p>
+        </section>
+    </main>
+
+    <!-- Подвал -->
+    <footer id="footer">
+        <div class="container footer-content">
+            <div><img class="footer-logo" src="img/footer-logo.png" alt="Mafia Rekvizit"><p>Интернет-магазин реквизита для игры в мафию</p><small>© 2019</small></div>
+            <div><h3>Каталог</h3><p>Наборы для мафии</p><p>Маски</p><p>Номерки</p><p>Карты</p></div>
+            <div><h3>Сервис и поддержка</h3><p>О магазине</p><p>Доставка и оплата</p><p>Скидки и акции</p></div>
+            <div><h3>Контакты</h3><p>8 (064) 765-23-34</p><p>shop@mafia-rekvizit.ru</p></div>
+            <div><h3>Скидка 10% за подписку</h3><input type="email" placeholder="Email" aria-label="Email для подписки"><button>Подписаться</button><p><img class="payments" src="img/payments.png" alt="Способы оплаты"></p></div>
+        </div>
+    </footer>
+</body>
+</html>
